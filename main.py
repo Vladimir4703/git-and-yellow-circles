@@ -29,7 +29,7 @@ class Circles(QMainWindow):
 
     def paintEvent(self, a0):
         painter = QPainter(self)
-        painter.setBrush(QColor(232, 32, 32))
+        painter.setBrush(QColor(255, 255, 0))
 
         for circle in self.circles_list_coordinates:
             painter.drawEllipse(QPoint(circle[0], circle[1]), circle[2], circle[-1])
